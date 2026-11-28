@@ -1,0 +1,28 @@
+cat << 'EOF' > .gitignore
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# macOS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Lab 4 Sandbox secrets, databases & Spark checkpoints (KHÔNG push lên Git)
+work/sandbox/
+work/checkpoint-*/
+*.token
+*.sqlite
+*.sqlite3
+*.db
+
+# Spark / Hadoop temporary files
+spark-warehouse/
+derby.log
+metastore_db/
+EOF
