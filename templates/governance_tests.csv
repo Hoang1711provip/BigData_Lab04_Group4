@@ -1,13 +1,13 @@
 id,probe,expected,observed,evidence_path
-G01,Invalid credential,401 and no business-state mutation,,
-G02,Analyst review attempt,403 with no approval,,
-G03,Self-approval despite overlapping role,403 with no approval,,
-G04,Changed decision payload,409 with no altered decision,,
-G05,Short review reason,400 and still pending,,
-G06,Review NORMAL or HOLD,409 and no outbox,,
-G07,Dispatch before approval,zero tickets,,
-G08,Three approvals and two rejections,three outbox entries and two rejected,,
-G09,Pause then dispatch,409 and zero new effects,,
-G10,Fault after receiver commit,503 with one ticket and sender still pending,,
-G11,Retry and another dispatch,three distinct tickets then zero new effects,,
-G12,Edit truncate or rehash audit copies,external-anchor verification rejects mutations,,
+G01,Invalid credential,401 and no business-state mutation,HTTP 401; PASS,work/G01.json
+G02,Analyst review attempt,403 with no approval,HTTP 403; PASS,work/G02.json
+G03,Self-approval despite overlapping role,403 with no approval,HTTP 403; PASS,work/G03.json
+G04,Changed decision payload,409 with no altered decision,HTTP 409; PASS,work/G04.json
+G05,Short review reason,400 and still pending,HTTP 400; PASS,work/G05.json
+G06,Review NORMAL or HOLD,409 and no outbox,HTTP 409; PASS,work/G06.json
+G07,Dispatch before approval,zero tickets,HTTP 200; delivered=0,work/before_approval.json
+G08,Three approvals and two rejections,three outbox entries and two rejected,3 APPROVED; 2 REJECTED,work/post_review.json
+G09,Pause then dispatch,409 and zero new effects,HTTP 409; dispatch paused,work/blocked.json
+G10,Fault after receiver commit,503 with one ticket and sender still pending,HTTP 503; failure after receiver commit,work/failure.json
+G11,Retry and another dispatch,three distinct tickets then zero new effects,delivered=3; deduplicated=1; repeat=0,work/recovered.json
+G12,Edit truncate or rehash audit copies,external-anchor verification rejects mutations,4/4 audit cases PASS,work/audit_challenge.json
