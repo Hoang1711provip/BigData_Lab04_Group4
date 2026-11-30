@@ -5,31 +5,32 @@
     "host": "DESKTOP-UHCRB1I",
     "python": "3.12.3",
     "spark": "4.0.1",
-    "application_id": "local-1796020066321",
-    "query_id": "055c2713-3b89-40fb-b558-dbd45cb47817",
-    "run_id": "9d18f1a1-3167-45e4-ab88-7f3dbd5af0a6",
-    "wall_seconds": 31.611433551999994
+    "application_id": "local-1796024067035",
+    "query_id": "0cd03ea2-6f9a-4074-b880-aa9a0b3d3b33",
+    "run_id": "3b675c43-0d03-4c7e-ad7f-604470ff6a6a",
+    "wall_seconds": 31.749961639000503
   },
   "batches": [
     {
       "batch_id": 0,
       "input_rows": 200,
-      "new_decisions": 200,
-      "replays": 0
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.2675660999993852
     },
     {
       "batch_id": 1,
       "input_rows": 200,
-      "new_decisions": 200,
-      "replays": 0
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.21413536399995792
     },
     {
       "batch_id": 2,
       "input_rows": 200,
-      "new_decisions": 200,
-      "replays": 0
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.24412472400035767
     }
-  ],
-  "reconstructed": true,
-  "reconstruction_note": "Batch metrics reconstructed from the recorded first-run results and subsequent replay evidence. Original callback timings are unavailable."
+  ]
 }

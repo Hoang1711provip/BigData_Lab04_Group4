@@ -1,19 +1,19 @@
 [
   {
-    "id": "7e89c297-4482-4bb3-8ddd-b39634e1f83a",
-    "runId": "bb75d13d-739d-4b4c-b7e1-8f1ef5d155f3",
+    "id": "5c758b11-5efb-48b8-abf0-8056304e836d",
+    "runId": "2a9f12fc-1e8d-4354-80cd-36032e8c686e",
     "name": null,
-    "timestamp": "2026-11-30T06:29:25.169Z",
+    "timestamp": "2026-11-30T07:37:53.218Z",
     "batchId": 0,
-    "batchDuration": 2673,
+    "batchDuration": 2778,
     "durationMs": {
-      "triggerExecution": 2662,
-      "queryPlanning": 514,
-      "getBatch": 100,
-      "commitOffsets": 237,
-      "latestOffset": 152,
-      "addBatch": 1503,
-      "walCommit": 132
+      "triggerExecution": 2775,
+      "queryPlanning": 510,
+      "getBatch": 123,
+      "commitOffsets": 270,
+      "latestOffset": 174,
+      "addBatch": 1512,
+      "walCommit": 159
     },
     "eventTime": {},
     "stateOperators": [],
@@ -25,7 +25,7 @@
         "latestOffset": "None",
         "numInputRows": 200,
         "inputRowsPerSecond": 0.0,
-        "processedRowsPerSecond": 74.82229704451926,
+        "processedRowsPerSecond": 71.99424046076314,
         "metrics": {}
       }
     ],
@@ -36,24 +36,24 @@
     },
     "numInputRows": 200,
     "inputRowsPerSecond": 0.0,
-    "processedRowsPerSecond": 74.82229704451926,
+    "processedRowsPerSecond": 71.99424046076314,
     "observedMetrics": {}
   },
   {
-    "id": "7e89c297-4482-4bb3-8ddd-b39634e1f83a",
-    "runId": "bb75d13d-739d-4b4c-b7e1-8f1ef5d155f3",
+    "id": "5c758b11-5efb-48b8-abf0-8056304e836d",
+    "runId": "2a9f12fc-1e8d-4354-80cd-36032e8c686e",
     "name": null,
-    "timestamp": "2026-11-30T06:29:27.867Z",
+    "timestamp": "2026-11-30T07:37:56.023Z",
     "batchId": 1,
-    "batchDuration": 754,
+    "batchDuration": 998,
     "durationMs": {
-      "triggerExecution": 754,
-      "queryPlanning": 11,
-      "getBatch": 45,
-      "commitOffsets": 120,
-      "latestOffset": 132,
-      "addBatch": 322,
-      "walCommit": 116
+      "triggerExecution": 998,
+      "queryPlanning": 16,
+      "getBatch": 64,
+      "commitOffsets": 141,
+      "latestOffset": 171,
+      "addBatch": 440,
+      "walCommit": 154
     },
     "eventTime": {},
     "stateOperators": [],
@@ -64,8 +64,8 @@
         "endOffset": "{\"logOffset\":1}",
         "latestOffset": "None",
         "numInputRows": 200,
-        "inputRowsPerSecond": 74.12898443291327,
-        "processedRowsPerSecond": 265.2519893899204,
+        "inputRowsPerSecond": 71.301247771836,
+        "processedRowsPerSecond": 200.40080160320642,
         "metrics": {}
       }
     ],
@@ -75,25 +75,25 @@
       "metrics": {}
     },
     "numInputRows": 200,
-    "inputRowsPerSecond": 74.12898443291327,
-    "processedRowsPerSecond": 265.2519893899204,
+    "inputRowsPerSecond": 71.301247771836,
+    "processedRowsPerSecond": 200.40080160320642,
     "observedMetrics": {}
   },
   {
-    "id": "7e89c297-4482-4bb3-8ddd-b39634e1f83a",
-    "runId": "bb75d13d-739d-4b4c-b7e1-8f1ef5d155f3",
+    "id": "5c758b11-5efb-48b8-abf0-8056304e836d",
+    "runId": "2a9f12fc-1e8d-4354-80cd-36032e8c686e",
     "name": null,
-    "timestamp": "2026-11-30T06:29:28.623Z",
+    "timestamp": "2026-11-30T07:37:57.023Z",
     "batchId": 2,
-    "batchDuration": 763,
+    "batchDuration": 858,
     "durationMs": {
-      "triggerExecution": 763,
+      "triggerExecution": 858,
       "queryPlanning": 9,
-      "getBatch": 48,
-      "commitOffsets": 113,
-      "latestOffset": 139,
-      "addBatch": 328,
-      "walCommit": 122
+      "getBatch": 56,
+      "commitOffsets": 143,
+      "latestOffset": 164,
+      "addBatch": 342,
+      "walCommit": 136
     },
     "eventTime": {},
     "stateOperators": [],
@@ -104,8 +104,8 @@
         "endOffset": "{\"logOffset\":2}",
         "latestOffset": "None",
         "numInputRows": 200,
-        "inputRowsPerSecond": 264.55026455026456,
-        "processedRowsPerSecond": 262.1231979030144,
+        "inputRowsPerSecond": 200.0,
+        "processedRowsPerSecond": 233.1002331002331,
         "metrics": {}
       }
     ],
@@ -115,8 +115,8 @@
       "metrics": {}
     },
     "numInputRows": 200,
-    "inputRowsPerSecond": 264.55026455026456,
-    "processedRowsPerSecond": 262.1231979030144,
+    "inputRowsPerSecond": 200.0,
+    "processedRowsPerSecond": 233.1002331002331,
     "observedMetrics": {}
   }
 ]

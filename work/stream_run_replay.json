@@ -5,10 +5,10 @@
     "host": "DESKTOP-UHCRB1I",
     "python": "3.12.3",
     "spark": "4.0.1",
-    "application_id": "local-1796020160704",
-    "query_id": "7e89c297-4482-4bb3-8ddd-b39634e1f83a",
-    "run_id": "bb75d13d-739d-4b4c-b7e1-8f1ef5d155f3",
-    "wall_seconds": 28.119887561999917
+    "application_id": "local-1796024267051",
+    "query_id": "5c758b11-5efb-48b8-abf0-8056304e836d",
+    "run_id": "2a9f12fc-1e8d-4354-80cd-36032e8c686e",
+    "wall_seconds": 31.09690825999951
   },
   "batches": [
     {
@@ -16,21 +16,21 @@
       "input_rows": 200,
       "new_decisions": 0,
       "replays": 200,
-      "callback_seconds": 0.20194735099994432
+      "callback_seconds": 0.22153276300014113
     },
     {
       "batch_id": 1,
       "input_rows": 200,
       "new_decisions": 0,
       "replays": 200,
-      "callback_seconds": 0.17605916899992735
+      "callback_seconds": 0.2302834089996395
     },
     {
       "batch_id": 2,
       "input_rows": 200,
       "new_decisions": 0,
       "replays": 200,
-      "callback_seconds": 0.19599273500000436
+      "callback_seconds": 0.2068866950003212
     }
   ]
 }
