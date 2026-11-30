@@ -1,11 +1,6 @@
-member,technical_role,code_commit_or_hash,evidence_path,cross_check,individual_demo
-A,Duong Hai Khoi — Task 3 (20%),"6cc76c6
-",work/stream_run_first.json,Verify restart and replay,Demo Spark streaming
-B,Pham Chi Dung — Task 1 (20%),"fcb40bd
-",work/baseline.json,Verify input hashes and cutoff,Demo baseline
-C,Mai Quang Diep — Task 2 (20%),"20c34dd
-",work/validation_report.json,Verify metrics and threshold,Demo calibration
-D,Do Duc Kiet — Task 4 (20%),"6cc76c6
-",work/recovered.json,Verify RBAC and deduplication,Demo HTTP 503 recovery
-E,Dinh Huy Hoang — Task 5 (20%),"6cc76c6
-",work/audit_challenge.json,Verify audit and lineage,Demo Audit Challenge
+ï»¿member,technical_role,code_commit_or_hash,evidence_path,cross_check,individual_demo
+A,Duong Hai Khoi â€” Task 3 (20%),6cc76c6,work/stream_run_first.json,Verify restart and replay,Demo Spark streaming
+B,Pham Chi Dung â€” Task 1 (20%),fcb40bd,work/baseline.json,Verify input hashes and cutoff,Demo baseline
+C,Mai Quang Diep â€” Task 2 (20%),20c34dd,work/validation_report.json,Verify metrics and threshold,Demo calibration
+D,Do Duc Kiet â€” Task 4 (20%),6cc76c6,work/recovered.json,Verify RBAC and deduplication,Demo HTTP 503 recovery
+E,Dinh Huy Hoang â€” Task 5 (20%),6cc76c6,work/audit_challenge.json,Verify audit and lineage,Demo Audit Challenge
