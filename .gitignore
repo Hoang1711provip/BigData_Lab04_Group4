@@ -26,3 +26,9 @@ spark-warehouse/
 derby.log
 metastore_db/
 EOF
+# Local Git and nested repositories
+FETCH_HEAD
+BigData_Lab04_Group4/
+
+# Diagnostic artifacts
+work/check_after_error.json

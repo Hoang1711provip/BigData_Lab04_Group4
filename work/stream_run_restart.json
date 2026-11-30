@@ -1,0 +1,14 @@
+{
+  "runtime": {
+    "mode": "spark",
+    "master": "local[2]",
+    "host": "DESKTOP-UHCRB1I",
+    "python": "3.12.3",
+    "spark": "4.0.1",
+    "application_id": "local-1796029974915",
+    "query_id": "24174001-c53a-4d82-9ea1-f03f9274c541",
+    "run_id": "7865f737-57cf-4635-9743-cfbbe8816400",
+    "wall_seconds": 27.08604047799963
+  },
+  "batches": []
+}

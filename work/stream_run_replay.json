@@ -1,0 +1,36 @@
+{
+  "runtime": {
+    "mode": "spark",
+    "master": "local[2]",
+    "host": "DESKTOP-UHCRB1I",
+    "python": "3.12.3",
+    "spark": "4.0.1",
+    "application_id": "local-1796030012551",
+    "query_id": "831d8316-301c-4b74-92a7-489f843ce8a0",
+    "run_id": "4781e12d-d9af-47cf-b694-3e22d0537ffa",
+    "wall_seconds": 30.89132013500057
+  },
+  "batches": [
+    {
+      "batch_id": 0,
+      "input_rows": 200,
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.21576776199981396
+    },
+    {
+      "batch_id": 1,
+      "input_rows": 200,
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.21379198800059385
+    },
+    {
+      "batch_id": 2,
+      "input_rows": 200,
+      "new_decisions": 0,
+      "replays": 200,
+      "callback_seconds": 0.2128439839998464
+    }
+  ]
+}

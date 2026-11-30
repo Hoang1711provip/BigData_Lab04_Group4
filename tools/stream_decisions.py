@@ -7,6 +7,7 @@ import os
 import platform
 import sys
 import time
+import json
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -155,7 +156,9 @@ def main():
         )
         query.awaitTermination()
         runtime_meta.update(query_id=str(query.id), run_id=str(query.runId))
-        write_json(work_dir / f"stream_progress_{args.label}.json", query.recentProgress)
+        progress = json.loads(json.dumps(query.recentProgress, default=str))
+        write_json(work_dir / f"stream_progress_{args.label}.json", progress)
+        # write_json(work_dir / f"stream_progress_{args.label}.json", query.recentProgress)
         spark.stop()
 
     runtime_meta["wall_seconds"] = time.perf_counter() - run_start

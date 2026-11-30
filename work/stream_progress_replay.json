@@ -1,0 +1,122 @@
+[
+  {
+    "id": "831d8316-301c-4b74-92a7-489f843ce8a0",
+    "runId": "4781e12d-d9af-47cf-b694-3e22d0537ffa",
+    "name": null,
+    "timestamp": "2026-11-30T09:13:37.822Z",
+    "batchId": 0,
+    "batchDuration": 2824,
+    "durationMs": {
+      "triggerExecution": 2820,
+      "queryPlanning": 533,
+      "getBatch": 122,
+      "commitOffsets": 267,
+      "latestOffset": 176,
+      "addBatch": 1541,
+      "walCommit": 154
+    },
+    "eventTime": {},
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "FileStreamSource[file:/mnt/d/bigdatalab04/data/events/test]",
+        "startOffset": "None",
+        "endOffset": "{\"logOffset\":0}",
+        "latestOffset": "None",
+        "numInputRows": 200,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 70.8215297450425,
+        "metrics": {}
+      }
+    ],
+    "sink": {
+      "description": "ForeachBatchSink",
+      "numOutputRows": -1,
+      "metrics": {}
+    },
+    "numInputRows": 200,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 70.8215297450425,
+    "observedMetrics": {}
+  },
+  {
+    "id": "831d8316-301c-4b74-92a7-489f843ce8a0",
+    "runId": "4781e12d-d9af-47cf-b694-3e22d0537ffa",
+    "name": null,
+    "timestamp": "2026-11-30T09:13:40.674Z",
+    "batchId": 1,
+    "batchDuration": 1827,
+    "durationMs": {
+      "triggerExecution": 1827,
+      "queryPlanning": 16,
+      "getBatch": 963,
+      "commitOffsets": 139,
+      "latestOffset": 168,
+      "addBatch": 390,
+      "walCommit": 143
+    },
+    "eventTime": {},
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "FileStreamSource[file:/mnt/d/bigdatalab04/data/events/test]",
+        "startOffset": "{\"logOffset\":0}",
+        "endOffset": "{\"logOffset\":1}",
+        "latestOffset": "None",
+        "numInputRows": 200,
+        "inputRowsPerSecond": 70.12622720897616,
+        "processedRowsPerSecond": 109.46907498631637,
+        "metrics": {}
+      }
+    ],
+    "sink": {
+      "description": "ForeachBatchSink",
+      "numOutputRows": -1,
+      "metrics": {}
+    },
+    "numInputRows": 200,
+    "inputRowsPerSecond": 70.12622720897616,
+    "processedRowsPerSecond": 109.46907498631637,
+    "observedMetrics": {}
+  },
+  {
+    "id": "831d8316-301c-4b74-92a7-489f843ce8a0",
+    "runId": "4781e12d-d9af-47cf-b694-3e22d0537ffa",
+    "name": null,
+    "timestamp": "2026-11-30T09:13:42.503Z",
+    "batchId": 2,
+    "batchDuration": 839,
+    "durationMs": {
+      "triggerExecution": 838,
+      "queryPlanning": 12,
+      "getBatch": 53,
+      "commitOffsets": 135,
+      "latestOffset": 152,
+      "addBatch": 343,
+      "walCommit": 136
+    },
+    "eventTime": {},
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "FileStreamSource[file:/mnt/d/bigdatalab04/data/events/test]",
+        "startOffset": "{\"logOffset\":1}",
+        "endOffset": "{\"logOffset\":2}",
+        "latestOffset": "None",
+        "numInputRows": 200,
+        "inputRowsPerSecond": 109.34937124111536,
+        "processedRowsPerSecond": 238.37902264600717,
+        "metrics": {}
+      }
+    ],
+    "sink": {
+      "description": "ForeachBatchSink",
+      "numOutputRows": -1,
+      "metrics": {}
+    },
+    "numInputRows": 200,
+    "inputRowsPerSecond": 109.34937124111536,
+    "processedRowsPerSecond": 238.37902264600717,
+    "observedMetrics": {}
+  }
+]
