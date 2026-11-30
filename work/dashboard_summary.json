@@ -1,0 +1,24 @@
+{
+  "decision_count": 600,
+  "routes": {
+    "NORMAL": 467,
+    "ALERT": 113,
+    "HOLD": 20
+  },
+  "statuses": {
+    "RECORDED": 487,
+    "DISPATCHED": 3,
+    "REJECTED": 2,
+    "PENDING": 108
+  },
+  "receiver_tickets": 3,
+  "audit_ok": true,
+  "audit_anchor": {
+    "count": 621,
+    "last_hash": "c6c0c72daa565754acef46d9af02d3bb3fb933513050e7fe529b0956c2176a90"
+  },
+  "callback_sample_count": 6,
+  "callback_p95_seconds": 0.21576776199981396,
+  "timing_scope": "Observed bounded callback time, not event-to-action latency or an SLO.",
+  "historical_gold_rows": 20
+}
