@@ -1,0 +1,35 @@
+{
+  "runtime": {
+    "mode": "spark",
+    "master": "local[2]",
+    "host": "DESKTOP-UHCRB1I",
+    "python": "3.12.3",
+    "spark": "4.0.1",
+    "application_id": "local-1796020066321",
+    "query_id": "055c2713-3b89-40fb-b558-dbd45cb47817",
+    "run_id": "9d18f1a1-3167-45e4-ab88-7f3dbd5af0a6",
+    "wall_seconds": 31.611433551999994
+  },
+  "batches": [
+    {
+      "batch_id": 0,
+      "input_rows": 200,
+      "new_decisions": 200,
+      "replays": 0
+    },
+    {
+      "batch_id": 1,
+      "input_rows": 200,
+      "new_decisions": 200,
+      "replays": 0
+    },
+    {
+      "batch_id": 2,
+      "input_rows": 200,
+      "new_decisions": 200,
+      "replays": 0
+    }
+  ],
+  "reconstructed": true,
+  "reconstruction_note": "Batch metrics reconstructed from the recorded first-run results and subsequent replay evidence. Original callback timings are unavailable."
+}
