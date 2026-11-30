@@ -16,7 +16,7 @@
     "schemas/decision_contract.json",
     "schemas/policy.schema.json"
   ],
-  "trusted_manifest_sha256": "08a6e958c3fd26b25b1259e882d35583d841de2cb4dc080c8cdd6778954d86a3",
+  "trusted_manifest_sha256": "1a4a8475166bea72626ea3b4fc4fdf84b1681dac18f7fa58844b7e60b7fc806e",
   "handoff_mode": "course-fallback",
   "silver_rows": 9710,
   "gold_rows": 20,

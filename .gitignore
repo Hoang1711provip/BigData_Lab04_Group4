@@ -1,3 +1,4 @@
+cat << 'EOF' > .gitignore
 # Python virtual environment & cache
 venv/
 .venv/
@@ -12,7 +13,7 @@ __pycache__/
 .vscode/
 .idea/
 
-# Lab 4 secrets, databases & Spark checkpoints
+# Lab 4 Sandbox secrets, databases & Spark checkpoints (KHÔNG push lên Git)
 work/sandbox/
 work/checkpoint-*/
 *.token
@@ -24,4 +25,4 @@ work/checkpoint-*/
 spark-warehouse/
 derby.log
 metastore_db/
-FETCH_HEAD
+EOF

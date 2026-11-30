@@ -39,7 +39,7 @@ def read_json(path):
 def write_json(path, value) -> None:
     target = Path(path)
     target.parent.mkdir(parents=True, exist_ok=True)
-    payload = json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False, default=str) + "\n"
+    payload = json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
     target.write_text(payload, encoding="utf-8")
 
 
